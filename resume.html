@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>프로필 - KJ의 포트폴리오</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="clock"></div>
+    <header class="sub-page">
+        <div class="header-container">
+            <a href="index.html" class="home-btn">HOME</a>
+            <nav>
+                <ul>
+                    <li><a href="about.html">소개</a></li>
+                    <li><a href="resume.html" class="active">프로필</a></li>
+                    <li><a href="self-intro.html">자기소개서</a></li>
+                    <li><a href="portfolio.html">포트폴리오</a></li>
+                </ul>
+            </nav>
+            <button class="burger" id="burger" aria-label="메뉴 열기">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="drawer" id="drawer" aria-hidden="true">
+        <div class="panel" role="dialog" aria-modal="true">
+            <div class="panel-header">
+                <strong>메뉴</strong>
+                <button class="burger" id="closeDrawer" aria-label="메뉴 닫기"><i class="fas fa-times"></i></button>
+            </div>
+            <a href="about.html" data-close>소개</a>
+            <a href="resume.html" data-close>프로필</a>
+            <a href="self-intro.html" data-close>자기소개서</a>
+            <a href="portfolio.html" data-close>포트폴리오</a>
+        </div>
+    </div>
+
+    <section id="resume">
+        <div class="section-title">
+            <h2>프로필</h2>
+        </div>
+        <div class="resume-container">
+            <div class="resume-item">
+                <h3><i class="fas fa-graduation-cap"></i> 학력</h3>
+                <ul>
+                    <li>2021.03.~ 경상국립대학교 기계공학부 3학년 재학 중</li>
+                    <li>2021.02. 창원고등학교 졸업</li>
+                </ul>
+            </div>
+
+            <div class="resume-item">
+                <h3><i class="fas fa-certificate"></i> 자격증</h3>
+                <ul>
+                    <li>ISO 9001/14001</li>
+                    <li>6시그마 GB</li>
+                </ul>
+            </div>
+
+            <div class="resume-item">
+                <h3><i class="fas fa-tools"></i> 기술 스택</h3>
+                <div class="skills">
+                    <span>CAD</span><span>C++</span><span>MATLAB</span><span>인벤터</span><span>Rhino</span><span>CATIA</span><span>ANSYS</span><span>HTML/CSS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 KJ. All rights reserved.</p>
+    </footer>
+    <script src="clock.js"></script>
+</body>
+</html>

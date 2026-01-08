@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>소개 - KJ의 포트폴리오</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="clock"></div>
+    <header class="sub-page">
+        <div class="header-container">
+            <a href="index.html" class="home-btn">HOME</a>
+            <nav>
+                <ul>
+                    <li><a href="about.html" class="active">소개</a></li>
+                    <li><a href="resume.html">프로필</a></li>
+                    <li><a href="self-intro.html">자기소개서</a></li>
+                    <li><a href="portfolio.html">포트폴리오</a></li>
+                </ul>
+            </nav>
+            <button class="burger" id="burger" aria-label="메뉴 열기">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="drawer" id="drawer" aria-hidden="true">
+        <div class="panel" role="dialog" aria-modal="true">
+            <div class="panel-header">
+                <strong>메뉴</strong>
+                <button class="burger" id="closeDrawer" aria-label="메뉴 닫기"><i class="fas fa-times"></i></button>
+            </div>
+            <a href="about.html" data-close>소개</a>
+            <a href="resume.html" data-close>프로필</a>
+            <a href="self-intro.html" data-close>자기소개서</a>
+            <a href="portfolio.html" data-close>포트폴리오</a>
+        </div>
+    </div>
+
+    <section id="about">
+        <div class="section-title">
+            <h2>소개</h2>
+        </div>
+        <div class="about-container">
+            <div class="about-image">
+                <img src="ex.jpg" alt="KJ 프로필 이미지">
+            </div>
+            <div class="about-text">
+                <p class="highlight">"설계 도면을 넘어, 혁신을 현실로 만드는 엔지니어 KJ입니다."</p>
+                <p>어린 시절 장난감 자동차를 분해하며 시작된 호기심은 이제 정밀한 기계 시스템을 설계하고 해석하는 전문성으로 성장했습니다. 기계공학을 전공하며 CATIA와 ANSYS를 활용해 자율주행 RC카를 직접 가공·조립하고, 전기차 배터리의 열유동 문제를 해결하며 엔지니어링 역량을 쌓았습니다.</p>
+                <p>하지만 저는 기계 앞에만 머무르지 않았습니다. 창업 동아리 활동을 통해 아이디어를 비즈니스 모델로 발전시키고, 웹 개발을 독학하며 사용자 경험(UX)까지 고민하는 융합형 인재로 거듭났습니다. 하드웨어의 견고함과 소프트웨어의 유연함을 겸비한 저의 이야기가 궁금하시다면, 지금 바로 포트폴리오를 확인해 주세요!</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 KJ. All rights reserved.</p>
+    </footer>
+    <script src="clock.js"></script>
+</body>
+</html>
